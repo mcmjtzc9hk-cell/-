@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PENTAGON — Игровой клуб</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+header {
+  padding: 80px 20px;
+  text-align: center;
+  background: radial-gradient(circle at top, #222, #000);
+}
+header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #f5c542;
+}
+header p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: #f5c542;
+  color: #000;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #f5c542;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+.card h3 {
+  margin-bottom: 10px;
+}
+.price {
+  font-size: 26px;
+  color: #f5c542;
+}
+footer {
+  background: #000;
+  padding: 30px;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>PENTAGON</h1>
+  <p>Игровой клуб и кафе • PS5 • Мощные ПК • 24/7</p>
+  <a class="btn" href="https://wa.me/79282991616">Забронировать в WhatsApp</a>
+</header>
+
+<section>
+  <h2>Почему мы</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🎮 Топовое железо</h3>
+      <p>PS5 и мощные игровые ПК для любых игр</p>
+    </div>
+    <div class="card">
+      <h3>☕ Кафе</h3>
+      <p>Фастфуд, напитки и доставка прямо к месту</p>
+    </div>
+    <div class="card">
+      <h3>🕒 24/7</h3>
+      <p>Играйте в любое время — мы всегда открыты</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Прайс</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>ПК</h3>
+      <p class="price">150 ₽ / час</p>
+    </div>
+    <div class="card">
+      <h3>PS5</h3>
+      <p class="price">200 ₽ / час</p>
+    </div>
+    <div class="card">
+      <h3>Ночная сессия</h3>
+      <p class="price">от 700 ₽</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Где мы находимся</h2>
+  <div class="card">
+    <p>📍 просп. И. Зязикова, 56В<br>Магас, Республика Ингушетия</p>
+    <p>⏰ Работаем круглосуточно</p>
+  </div>
+</section>
+
+<footer>
+  © PENTAGON Gaming Club<br>
+  Instagram: @pentagon.06
+</footer>
+
+</body>
+</html>
